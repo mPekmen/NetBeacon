@@ -16,8 +16,9 @@ People who want to understand what is connected to their own network, notice une
 - A device inventory with seen/last-seen records and user-friendly names.
 - Conservative local discovery and reachability checks.
 - A responsive web dashboard with real observations and clear uncertainty.
-- Opt-in notifications when a previously unseen device appears.
-- A documented install, permissions model, and storage policy.
+- A documented permissions model and storage policy.
+
+**Planned later:** read-only OpenWrt integration (v0.2), connectivity trends (v0.3), opt-in notifications for newly observed devices and trusted-device labels (v0.4), and tested Windows/Linux installation with secure remote access (v1.0). See the [roadmap](docs/roadmap.md) for the provisional milestones.
 
 **Not in the MVP:** vulnerability exploitation, invasive packet inspection, remote scanning of third-party networks, or cloud-managed accounts.
 
